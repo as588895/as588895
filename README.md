@@ -1,12 +1,36 @@
-# 👋 Hi, I'm Aman Singh
+# 👋 Hey, I'm Aman Singh!
 
-### 💻 Full Stack Developer (MERN) | Java | DSA
+### 🚀 Full Stack Developer (MERN) | Aspiring Software Engineer | Java & DSA
 
-🎓 B.Tech Information Technology — IMSEC '27  
-🚀 Building scalable and user-focused web applications  
-🧠 250+ LeetCode Problems | Problem Solving Enthusiast
+🎓 **B.Tech in Information Technology | IMSEC '27**
+
+💻 Building scalable, responsive & user-focused web applications.
+
+🧠 Solving **250+ LeetCode Problems** using Java.
+
+⚡ Turning creative ideas into real-world full-stack applications.
+
+🌱 Exploring Backend Development, AI Integration & Modern Web Technologies.
+
+### 🌐 Let's Connect & Explore My Work
+
+<p align="center">
+  <a href="https://www.aman-singh.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/as588895" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/aman-singh-222364298/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/amansingh0522/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
 
 ---
+
 
 ## 🚀 About Me
 
