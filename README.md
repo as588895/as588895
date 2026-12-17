@@ -1,220 +1,288 @@
+ <div align="center">
+
 # 👋 Hey, I'm Aman Singh!
 
-### 🚀 Full Stack Developer (MERN) | Aspiring Software Engineer | Java & DSA
+### 🚀 Full Stack Developer (MERN) | Java | Data Structures & Algorithms
 
-🎓 **B.Tech in Information Technology | IMSEC '27**
+**Building Ideas Into Scalable Digital Experiences.**
 
-💻 Building scalable, responsive & user-focused web applications.
+🎓 B.Tech Information Technology | IMSEC '27
 
-🧠 Solving **250+ LeetCode Problems** using Java.
-
-⚡ Turning creative ideas into real-world full-stack applications.
-
-🌱 Exploring Backend Development, AI Integration & Modern Web Technologies.
-
-### 🌐 Let's Connect & Explore My Work
-
-<p align="center">
-  <a href="https://www.aman-singh.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<p>
+  <a href="https://www.aman-singh.dev/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-2563EB?style=for-the-badge" />
   </a>
-  <a href="https://github.com/as588895" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/as588895">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://www.linkedin.com/in/aman-singh-222364298/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/aman-singh-222364298/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://leetcode.com/u/amansingh0522/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <a href="https://leetcode.com/u/amansingh0522/">
+    <img src="https://img.shields.io/badge/LeetCode-250%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
 </p>
 
----
+<img src="https://komarev.com/ghpvc/?username=as588895&label=Profile%20Views&color=2563EB&style=flat" />
 
-
-## 🚀 About Me
-
-I'm an Information Technology undergraduate and aspiring **Full Stack Developer** focused on building modern, scalable and user-friendly web applications.
-
-I work primarily with the **MERN stack** and enjoy solving programming problems using **Java**.
-
-- 🔭 Currently working on **SURAKSHA-X**
-- 💻 Building full-stack applications using **React.js, Node.js, Express.js & MongoDB**
-- 🧠 Practicing **Data Structures & Algorithms with Java**
-- 🌐 Interested in **Full Stack Development, AI Integration & Backend Development**
-- 📚 Continuously learning and improving my development skills
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-### 💻 Programming Languages
-`Java` `JavaScript` `Python` `C` `SQL`
+```javascript
+const aman = {
+    name: "Aman Singh",
+    role: "Full Stack Developer",
+    education: "B.Tech IT @ IMSEC '27",
 
-### 🌐 Frontend
-`HTML` `CSS` `JavaScript` `React.js` `Bootstrap` `Tailwind CSS`
+    techStack: {
+        frontend: ["React.js", "JavaScript", "Tailwind CSS"],
+        backend: ["Node.js", "Express.js", "REST APIs"],
+        database: ["MongoDB", "MySQL", "Oracle"],
+        languages: ["Java", "JavaScript", "Python", "C", "SQL"]
+    },
 
-### ⚙️ Backend
-`Node.js` `Express.js` `REST APIs` `Passport.js`
+    currentlyWorkingOn: "SURAKSHA-X",
+    problemSolving: "250+ LeetCode Problems",
+    interests: [
+        "Full Stack Development",
+        "Backend Development",
+        "AI Integration",
+        "Data Structures & Algorithms"
+    ],
 
-### 🗄️ Databases
-`MongoDB` `MongoDB Atlas` `MySQL` `Oracle`
+    mindset: "Learn. Build. Solve. Repeat."
+};
+```
 
-### 🧰 Tools & Platforms
-`Git` `GitHub` `VS Code` `Postman` `Vercel` `Render`
-
-### ☁️ Services & APIs
-`Cloudinary` `Mapbox` `Razorpay`
+- 🔭 Developing **SURAKSHA-X**, an intelligent hazard identification and relocation decision support system.
+- 💻 Building modern full-stack applications using the **MERN Stack**.
+- 🧠 Practicing DSA and problem-solving using **Java**.
+- 🌱 Exploring AI integration, backend development and modern web technologies.
 
 ---
 
-# 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-## 🌍 WanderNest — Travel & Accommodation Booking Platform
+**Languages**
 
-A full-stack travel and accommodation booking platform for discovering stays, managing properties, booking accommodations and sharing reviews.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,python,c,mysql" />
+</p>
 
-### ✨ Key Features
+**Frontend Development**
 
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap,tailwind" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+</p>
+
+**Tools, Platforms & Services**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render,cloudinary" />
+</p>
+
+- **Backend & Authentication:** REST APIs, Passport.js
+- **Databases:** MongoDB Atlas, MySQL, Oracle
+- **Maps & Payments:** Mapbox, Razorpay
+- **Media Services:** Cloudinary
+
+---
+
+## 🚀 Featured Projects
+
+### 🌍 01. WanderNest — Travel & Accommodation Platform
+
+A full-stack travel booking platform for discovering stays, managing properties and handling end-to-end accommodation bookings.
+
+**Key Features**
 - 🔐 Authentication & Authorization
-- 🏡 Property listing CRUD
-- 🔎 Search & accommodation discovery
-- ❤️ Wishlist
-- ⭐ Reviews & ratings
-- 🗺️ Interactive Mapbox maps
-- ☁️ Cloudinary image uploads
-- 💳 Razorpay payment integration
-- 📦 Booking management
-- 📋 My Orders section
-- ❌ Booking cancellation
-- 💰 Refund workflow
-- 🤖 WanderNest AI travel assistant
-- 🔑 Password change / reset functionality
-- 📱 Responsive UI
+- 🏡 Property CRUD, Search & Discovery
+- ❤️ Wishlist, Reviews & Ratings
+- 🗺️ Interactive Mapbox Integration
+- ☁️ Cloudinary Image Uploads
+- 💳 Razorpay Payment Integration
+- 📦 Booking Management & My Orders
+- ❌ Booking Cancellation & Refund Workflow
+- 🤖 AI Travel Assistant
+- 🔑 Password Change & Reset
+- 📱 Responsive User Interface
 
-**Tech:** React.js • Vite • Node.js • Express.js • MongoDB • EJS • Bootstrap • Passport.js • Cloudinary • Mapbox • Razorpay
+**Tech Stack:** React.js, Vite, Node.js, Express.js, MongoDB, EJS, Bootstrap, Passport.js, Cloudinary, Mapbox, Razorpay.
 
-🔗 [Live Demo](https://wandernest-7dn2.onrender.com/)
-
-🔗 [GitHub Repository](https://github.com/as588895/WanderNest-Travel-Accommodation-Platform)
-
----
-
-## 📈 Full-Stack Stock Trading Platform
-
-A full-stack stock trading application inspired by modern trading platforms.
-
-### ✨ Features
-
-- 🔐 User authentication
-- 📊 Trading dashboard
-- 📈 Stock management
-- 💼 Portfolio management
-- 🧾 Order management
-- ⚡ REST API based architecture
-
-**Tech:** React.js • Node.js • Express.js • MongoDB
-
-🔗 [GitHub Repository](https://github.com/as588895/Full-Stack-Stock-Trading-Platform)
-
----
-
-## 🛡️ SURAKSHA-X
-
-An AI-powered hazard identification and relocation decision support system designed to help analyze hazardous zones and support safer relocation decisions.
-
-### 🔨 Current Development
-
-- Hazard zone management
-- Location-based data
-- GIS integration
-- Role-based authentication
-- REST APIs
-- MongoDB backend
-- Map-based visualization
-
-**Tech:** React.js • Node.js • Express.js • MongoDB • Mapbox
-
-🔗 [GitHub Repository](https://github.com/as588895/SURAKSHA-X)
-
----
-
-## 🌦️ WeatherPulse
-
-A modern weather forecasting application providing real-time weather information through a responsive interface.
-
-**Tech:** React.js • Vite • JavaScript • OpenWeather API
-
-🔗 [Live Demo](https://weatherpulse-g3l8.onrender.com/)
-
-🔗 [GitHub Repository](https://github.com/as588895/WeatherPulse)
-
----
-
-# 🧠 Problem Solving
-
-- 🟢 **250+ LeetCode Problems**
-- 🏆 **50 Days LeetCode Badge**
-- 🏆 **100 Days LeetCode Badge**
-- 🏆 **200 Days LeetCode Badge**
-- ⭐ **HackerRank 3★**
-- 💻 Practicing DSA using **Java**
-
----
-
-# 📜 Certifications & Learning
-
-- ☕ Alpha DSA with Java — Apna College
-- 🌐 MERN Full Stack Development — EduSkills
-- 💻 Java Full Stack Development — EduSkills / AICTE
-- 🔐 Introduction to Cybersecurity — Cisco Networking Academy
-- 📊 Data Analytics Essentials — Cisco
-- 🤖 AI & Generative AI — Microsoft Learn
-- 🧠 NLP & Computer Vision — IBM SkillsBuild
-- 🚀 Discovering Entrepreneurship — Cisco Networking Academy
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-
-  <img
-    src="https://streak-stats.demolab.com/?user=as588895&theme=tokyonight&hide_border=true"
-    alt="Aman's GitHub Streak"
-  />
-
+<p>
+  <a href="https://wandernest-7dn2.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge&logo=render" />
+  </a>
+  <a href="https://github.com/as588895/WanderNest-Travel-Accommodation-Platform">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
 </p>
+
+---
+
+### 📈 02. Full-Stack Stock Trading Platform
+
+A full-stack stock trading application inspired by modern trading platforms, featuring user accounts and portfolio operations.
+
+**Key Features**
+- 🔐 User Authentication
+- 📊 Interactive Trading Dashboard
+- 📈 Stock Management
+- 💼 Portfolio Management
+- 🧾 Order Management
+- ⚡ REST API-Based Architecture
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB.
+
+<p>
+  <a href="https://github.com/as588895/Full-Stack-Stock-Trading-Platform">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+### 🛡️ 03. SURAKSHA-X — Intelligent Disaster Risk & Response System
+
+An AI-powered hazard identification and relocation decision support system designed to analyze hazardous zones and support safer relocation decisions.
+
+**Current Development**
+- 🚨 Hazard Zone Management
+- 📍 Location-Based Data
+- 🗺️ GIS Integration & Map Visualization
+- 🔐 Role-Based Authentication
+- ⚙️ REST API Development
+- 🗄️ MongoDB Backend
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mapbox.
+
+<p>
+  <a href="https://github.com/as588895/SURAKSHA-X">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+### 🌦️ 04. WeatherPulse — Weather Forecasting Application
+
+A modern and responsive weather application providing real-time weather information through an intuitive interface.
+
+**Key Features**
+- 🌤️ Real-Time Weather Information
+- 🌍 Location-Based Weather Search
+- 📱 Responsive User Interface
+- ⚡ OpenWeather API Integration
+
+**Tech Stack:** React.js, Vite, JavaScript, OpenWeather API.
+
+<p>
+  <a href="https://weatherpulse-g3l8.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge&logo=render" />
+  </a>
+  <a href="https://github.com/as588895/WeatherPulse">
+    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+## 🧠 Problem Solving & Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LeetCode-250%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+
+<img src="https://img.shields.io/badge/HackerRank-3%20Star-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+
+</div>
+
+| Platform | Achievement |
+|:---|:---|
+| 🟢 LeetCode | 250+ Problems Solved |
+| 🏆 LeetCode | 50 Days Badge |
+| 🏆 LeetCode | 100 Days Badge |
+| 🏆 LeetCode | 200 Days Badge |
+| ⭐ HackerRank | 3-Star |
+| 💻 DSA | Java |
+
+[**View My LeetCode Profile →**](https://leetcode.com/u/amansingh0522/)
+
+---
+
+## 📜 Certifications & Professional Learning
+
+| Certification | Organization |
+|:---|:---|
+| ☕ Alpha DSA with Java | Apna College |
+| 🌐 MERN Full Stack Development | EduSkills |
+| 💻 Java Full Stack Development | EduSkills / AICTE |
+| 🔐 Introduction to Cybersecurity | Cisco Networking Academy |
+| 📊 Data Analytics Essentials | Cisco |
+| 🤖 AI & Generative AI | Microsoft Learn |
+| 🧠 NLP & Computer Vision | IBM SkillsBuild |
+| 🚀 Discovering Entrepreneurship | Cisco Networking Academy |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=as588895&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=as588895&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=as588895&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
+<div align="center">
 
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=as588895&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6"
-    alt="Aman's GitHub Trophies"
-  />
+<img src="https://github-profile-trophy.vercel.app/?username=as588895&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
 
-</p>
-
-# 🤝 Connect With Me
-
-💼 **LinkedIn:**  
-[linkedin.com/in/aman-singh-222364298](https://www.linkedin.com/in/aman-singh-222364298/)
-
-🌐 **Portfolio:**  
-[aman-singh.dev](https://www.aman-singh.dev/)
-
-💻 **GitHub:**  
-[github.com/as588895](https://github.com/as588895)
-
-🧩 **LeetCode:**  
-[leetcode.com/u/amansingh0522](https://leetcode.com/u/amansingh0522/)
+</div>
 
 ---
 
-## ⭐ Thanks for visiting my profile!
+## 🤝 Let's Connect!
 
-I'm always interested in learning, building and collaborating on interesting projects.
+<div align="center">
+
+**Have an interesting idea or opportunity? Let's connect and build something meaningful!**
+
+<p>
+  <a href="https://www.aman-singh.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/aman-singh-222364298/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/as588895">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/amansingh0522/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+### ⭐ Thanks for visiting my profile!
+
+**💡 Code. Create. Learn. Repeat.**
+
+</div>
