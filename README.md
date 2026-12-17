@@ -65,28 +65,34 @@ const aman = {
 ---
 
 
-
-
 ## 🛠️ Tech Stack & Tools
 
 **Languages**
 <p>
   <img src="https://skillicons.dev/icons?i=java,js,python,c,mysql" />
+  <br />
+  Java &nbsp; JavaScript &nbsp; Python &nbsp; C &nbsp; MySQL
 </p>
 
 **Frontend Development**
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap,tailwind" />
+  <br />
+  HTML &nbsp; CSS &nbsp; React &nbsp; Vite &nbsp; Bootstrap &nbsp; Tailwind CSS
 </p>
 
 **Backend & Databases**
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+  <br />
+  Node.js &nbsp; Express.js &nbsp; MongoDB &nbsp; MySQL
 </p>
 
 **Tools, Platforms & Services**
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render,cloudinary" />
+  <br />
+  Git &nbsp; GitHub &nbsp; VS Code &nbsp; Postman &nbsp; Vercel &nbsp; Render &nbsp; Cloudinary
 </p>
 
 - **Backend & Authentication:** REST APIs, Passport.js
@@ -94,6 +100,7 @@ const aman = {
 - **Deployment:** Vercel, Render
 - **Maps & Payments:** Mapbox, Razorpay
 - **Media Services:** Cloudinary
+
 
 ---
 
