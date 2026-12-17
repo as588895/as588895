@@ -64,36 +64,59 @@ const aman = {
 
 ---
 
+
 ## 🛠️ Tech Stack & Tools
 
-**Languages**
+### 💻 Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,python,c,mysql" />
+<p align="center">
+  <a href="#"><img src="https://skillicons.dev/icons?i=java" height="45" /><br/>Java</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=js" height="45" /><br/>JavaScript</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=python" height="45" /><br/>Python</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=c" height="45" /><br/>C</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=mysql" height="45" /><br/>MySQL</a>
 </p>
 
-**Frontend Development**
+### 🎨 Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,bootstrap,tailwind" />
+<p align="center">
+  <a href="#"><img src="https://skillicons.dev/icons?i=html" height="45" /><br/>HTML5</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=css" height="45" /><br/>CSS3</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=react" height="45" /><br/>React</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=vite" height="45" /><br/>Vite</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=bootstrap" height="45" /><br/>Bootstrap</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=tailwind" height="45" /><br/>Tailwind CSS</a>
 </p>
 
-**Backend & Databases**
+### ⚙️ Backend & Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+<p align="center">
+  <a href="#"><img src="https://skillicons.dev/icons?i=nodejs" height="45" /><br/>Node.js</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=express" height="45" /><br/>Express.js</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=mongodb" height="45" /><br/>MongoDB</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=mysql" height="45" /><br/>MySQL</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=oracle" height="45" /><br/>Oracle</a>
 </p>
 
-**Tools, Platforms & Services**
+### 🧰 Tools, Platforms & Services
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,render,cloudinary" />
+<p align="center">
+  <a href="#"><img src="https://skillicons.dev/icons?i=git" height="45" /><br/>Git</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=github" height="45" /><br/>GitHub</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=vscode" height="45" /><br/>VS Code</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=postman" height="45" /><br/>Postman</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=vercel" height="45" /><br/>Vercel</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=render" height="45" /><br/>Render</a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=cloudinary" height="45" /><br/>Cloudinary</a>
 </p>
+
+### 🔌 Additional Technologies
 
 - **Backend & Authentication:** REST APIs, Passport.js
-- **Databases:** MongoDB Atlas, MySQL, Oracle
 - **Maps & Payments:** Mapbox, Razorpay
 - **Media Services:** Cloudinary
+- **Database Management:** MongoDB Atlas
+
 
 ---
 
