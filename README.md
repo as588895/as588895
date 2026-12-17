@@ -23,7 +23,7 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=as588895&label=Profile%20Views&color=2563EB&style=flat" />
+<!-- <img src="https://komarev.com/ghpvc/?username=as588895&label=Profile%20Views&color=2563EB&style=flat" /> -->
 
 </div>
 
@@ -129,9 +129,9 @@ A full-stack travel booking platform for discovering stays, managing properties 
 
 ---
 
-### 📈 02. Full-Stack Stock Trading Platform
+### 📈 02. Northstar — Full-Stack Stock Trading Platform
 
-A full-stack stock trading application inspired by modern trading platforms, featuring user accounts and portfolio operations.
+A full-stack stock trading application inspired by modern trading platforms, featuring user authentication, interactive dashboards and portfolio management.
 
 **Key Features**
 - 🔐 User Authentication
@@ -144,8 +144,11 @@ A full-stack stock trading application inspired by modern trading platforms, fea
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB.
 
 <p>
+  <a href="https://full-stack-stock-trading-platform-2-rouf.onrender.com/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Project-success?style=for-the-badge" />
+  </a>
   <a href="https://github.com/as588895/Full-Stack-Stock-Trading-Platform">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/💻_Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
@@ -155,7 +158,7 @@ A full-stack stock trading application inspired by modern trading platforms, fea
 
 An AI-powered hazard identification and relocation decision support system designed to analyze hazardous zones and support safer relocation decisions.
 
-**Current Development**
+**Key Features**
 - 🚨 Hazard Zone Management
 - 📍 Location-Based Data
 - 🗺️ GIS Integration & Map Visualization
@@ -166,8 +169,11 @@ An AI-powered hazard identification and relocation decision support system desig
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mapbox.
 
 <p>
+  <a href="https://suraksha-x-esyh.onrender.com/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Project-success?style=for-the-badge" />
+  </a>
   <a href="https://github.com/as588895/SURAKSHA-X">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/💻_Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
@@ -254,7 +260,7 @@ A modern and responsive weather application providing real-time weather informat
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=as588895&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
+<img src="https://gitshine.com/trophy?username=as588895&theme=tokyonight&no-frame=true&no-bg=true&column=6" width="100%" alt="GitHub Trophies" />
 
 </div>
 
